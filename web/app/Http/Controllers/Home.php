@@ -7,16 +7,9 @@ class Home extends Controller
     {
 
         $data = [
-            'title' => 'Página Inicial',
+            'title' => 'Main Page',
         ];
         return view('pages.home.index', $data);
     }
 
-    public function teste()
-    {
-        return redirect('/')
-            ->with('success', 'Tarefa criada com sucesso!')
-            ->withErrors("nao");
-
-    }
 }
